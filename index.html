@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Brotherhood Deluxe — Barbería Premium</title>
+    <meta name="description" content="Barber Shop premium en Barranquilla. Donde tu imagen se convierte en experiencia. Calidad, estilo y buena vibra. 💈📍 Cra. 45 #53-165 L-5A">
+    <meta name="theme-color" content="#0B0B0B">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- PRELOADER -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-logo">B</div>
+            <div class="loader-line"></div>
+            <p class="loader-text">Brotherhood Deluxe</p>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo" aria-label="Inicio">
+                <img src="img/logo.PNG" alt="Brotherhood Deluxe" class="logo-img">
+                <span class="logo-text">Brotherhood <em>Deluxe</em></span>
+            </a>
+            <div class="nav-links">
+                <a href="#hero" class="active">Inicio</a>
+                <a href="#about">Nosotros</a>
+                <a href="#services">Servicios</a>
+                <a href="#barbers">Barberos</a>
+                <a href="#gallery">Galería</a>
+                <a href="#testimonials">Testimonios</a>
+                <a href="#contact">Contacto</a>
+            </div>
+            <div class="nav-actions">
+                <a href="#" class="btn-gold-outline nav-cta">Reservar</a>
+                <button id="menu-toggle" class="menu-btn" aria-label="Menú">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="mobile-menu">
+            <div class="mobile-menu-inner">
+                <a href="#hero">Inicio</a>
+                <a href="#about">Nosotros</a>
+                <a href="#services">Servicios</a>
+                <a href="#barbers">Barberos</a>
+                <a href="#gallery">Galería</a>
+                <a href="#testimonials">Testimonios</a>
+                <a href="#contact">Contacto</a>
+                <a href="#" class="btn-gold">Reservar Cita</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="snap-container">
+    <!-- HERO -->
+    <section id="hero" class="hero snap-section">
+        <div class="hero-bg">
+            <picture>
+                <source srcset="assets/images/brotherhood-logo.jpeg" media="(min-width: 768px)">
+                <source srcset="assets/images/brotherhood-logo.jpeg" media="(max-width: 767px)">
+                <img src="assets/images/brotherhood-logo.jpeg" alt="Brotherhood Deluxe Barbería Premium" class="hero-img" loading="eager">
+            </picture>
+        </div>
+        <div class="hero-overlay"></div>
+        <canvas id="particles-canvas" class="hero-particles" aria-hidden="true"></canvas>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-line"></span>
+                <span class="badge-text">Est. 2024</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-sub">Barberia premium</span>
+                <span class="title-main">Brotherhood Deluxe</span>
+            </h1>
+            <p class="hero-subtitle">✨ Donde tu imagen se convierte en experiencia. Calidad, estilo y buena vibra. <span class="subtitle-icons">💈🥇</span></p>
+            <p class="hero-location">📍 Barranquilla, Atlántico — Cra. 45 #53-165 L-5A</p>
+            <div class="hero-actions">
+                <a href="#" class="btn-gold"><span>Reservar Cita</span><i class="fas fa-arrow-right"></i></a>
+                <a href="#barbers" class="btn-ghost"><span>Conocer Barberos</span><i class="fas fa-chevron-right"></i></a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item"><span class="stat-number" data-count="5">0</span><span class="stat-label">Calificación ★★★★★</span></div>
+                <div class="stat-item"><span class="stat-number" data-count="50">0</span><span class="stat-label">Barberos expertos</span></div>
+                <div class="stat-item"><span class="stat-number" data-count="9">0</span><span class="stat-label">Reseñas en Google</span></div>
+                <div class="stat-item"><span class="stat-number" data-count="10">0</span><span class="stat-label">Años de experiencia</span></div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Descubre</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about snap-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-frame">
+                        <img src="assets/images/hero-bg.jpg" alt="Interior de Brotherhood Deluxe" class="about-img" loading="lazy">
+                    </div>
+                    <div class="experience-badge">
+                        <span class="exp-number">15+</span>
+                        <span class="exp-text">Años de<br>Excelencia</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="section-tag"><span class="tag-line"></span><span>Nuestra Historia</span></div>
+                    <h2 class="section-title">Donde el estilo<br>encuentra su <em>esencia</em></h2>
+                    <p class="about-text">Brotherhood Deluxe nació de la visión de crear un espacio donde la tradición barberil se fusiona con la exclusividad moderna. Cada corte, cada detalle, cada experiencia está diseñada para el hombre que entiende que su imagen es su sello.</p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-wine-glass-alt"></i>
+                            <div><h4>Barra de cortesía</h4><p>Whiskey, café o champagne mientras te atienden</p></div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-crown"></i>
+                            <div><h4>Tratamiento VIP</h4><p>Toallas calientes, masajes y productos premium</p></div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-calendar-check"></i>
+                            <div><h4>Sin esperas</h4><p>Citas inteligentes con puntualidad garantizada</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section services snap-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag"><span class="tag-line"></span><span>Servicios Premium</span></div>
+                <h2 class="section-title">Artesanía capilar<br>de <em>clase mundial</em></h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-cut"></i></div>
+                    <h3>Corte Clásico</h3>
+                    <p>Corte tradicional con tijera y navaja, al más puro estilo de los años 20.</p>
+                    <div class="card-footer"><span class="price">$35.000</span><span class="duration">30 min</span></div>
+                </div>
+                <div class="service-card featured">
+                    <div class="card-badge">Más popular</div>
+                    <div class="card-icon"><i class="fas fa-wind"></i></div>
+                    <h3>Fade Premium</h3>
+                    <p>Degradado perfecto con máquina, difuminado impecable y acabado de navaja.</p>
+                    <div class="card-footer"><span class="price">$45.000</span><span class="duration">45 min</span></div>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-hand-paper"></i></div>
+                    <h3>Barba de Maestro</h3>
+                    <p>Arreglo de barba con toalla caliente, navaja y aceites esenciales.</p>
+                    <div class="card-footer"><span class="price">$25.000</span><span class="duration">20 min</span></div>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-gem"></i></div>
+                    <h3>Corte + Barba</h3>
+                    <p>Nuestro combo estrella: corte completo más arreglo de barba profesional.</p>
+                    <div class="card-footer"><span class="price">$55.000</span><span class="duration">50 min</span></div>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-paint-brush"></i></div>
+                    <h3>Diseño Exclusivo</h3>
+                    <p>Diseños personalizados con máquina, líneas geométricas y patrones únicos.</p>
+                    <div class="card-footer"><span class="price">$30.000</span><span class="duration">25 min</span></div>
+                </div>
+                <div class="service-card">
+                    <div class="card-icon"><i class="fas fa-spa"></i></div>
+                    <h3>Tratamiento Capilar</h3>
+                    <p>Lavado orgánico, masaje relajante y tratamiento regenerador premium.</p>
+                    <div class="card-footer"><span class="price">$40.000</span><span class="duration">40 min</span></div>
+                </div>
+            </div>
+            <div class="services-cta">
+                <a href="#" class="btn-gold">Ver Todos los Servicios <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BARBERS -->
+    <section id="barbers" class="section barbers snap-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag"><span class="tag-line"></span><span>Nuestro Equipo</span></div>
+                <h2 class="section-title">Artistas de la<br>navaja y <em>la tijera</em></h2>
+            </div>
+            <div class="barbers-grid">
+                <div class="barber-card">
+                    <div class="barber-image">
+                        <div class="barber-img-placeholder">JP</div>
+                        <div class="barber-social">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="barber-info">
+                        <h3>Juan Pérez</h3>
+                        <span class="barber-role">Maestro Barbero</span>
+                        <div class="barber-stats"><span>8 años exp.</span><span class="barber-rating"><i class="fas fa-star"></i> 4.9</span></div>
+                    </div>
+                </div>
+                <div class="barber-card">
+                    <div class="barber-image">
+                        <div class="barber-img-placeholder">CL</div>
+                        <div class="barber-social">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="barber-info">
+                        <h3>Carlos López</h3>
+                        <span class="barber-role">Especialista en Fade</span>
+                        <div class="barber-stats"><span>12 años exp.</span><span class="barber-rating"><i class="fas fa-star"></i> 5.0</span></div>
+                    </div>
+                </div>
+                <div class="barber-card">
+                    <div class="barber-image">
+                        <div class="barber-img-placeholder">AG</div>
+                        <div class="barber-social">
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        </div>
+                    </div>
+                    <div class="barber-info">
+                        <h3>Andrés García</h3>
+                        <span class="barber-role">Artista del Diseño</span>
+                        <div class="barber-stats"><span>6 años exp.</span><span class="barber-rating"><i class="fas fa-star"></i> 4.8</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery snap-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag"><span class="tag-line"></span><span>Galería</span></div>
+                <h2 class="section-title">Nuestro <em>portafolio</em> de arte</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="img/Captura.PNG" alt="Trabajo destacado" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><span>Fade Premium</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/Captura1.PNG" alt="Corte degradado" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><span>Corte Clásico</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/Captura2.PNG" alt="Arreglo de barba" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><span>Barba de Maestro</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/Captura3.PNG" alt="Diseño exclusivo" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><span>Diseño Exclusivo</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="img/Captura5.PNG" alt="Estilo premium" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><span>Estilo Premium</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="section testimonials snap-section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-tag"><span class="tag-line"></span><span>Testimonios</span></div>
+                <h2 class="section-title">Lo que dicen <em>nuestros</em> clientes</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Brotherhood Deluxe no es una barbería común. Es una experiencia que todo hombre debería vivir. La atención, el ambiente... insuperable."</p>
+                    <div class="testimonial-author"><div class="author-avatar">CM</div><div><strong>Carlos Mendoza</strong><span>Cliente desde 2022</span></div></div>
+                </div>
+                <div class="testimonial-card featured">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"Desde que llegué a Brotherhood entendí que había encontrado mi lugar. Juan es un artista con la tijera, nunca había quedado tan bien."</p>
+                    <div class="testimonial-author"><div class="author-avatar">AR</div><div><strong>Andrés Ruiz</strong><span>Cliente desde 2023</span></div></div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p>"El ambiente es simplemente espectacular. El whiskey de cortesía, la música, la atención... cada visita es un momento de relajación total."</p>
+                    <div class="testimonial-author"><div class="author-avatar">FM</div><div><strong>Felipe Moreno</strong><span>Cliente desde 2024</span></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta snap-section">
+        <div class="cta-bg"></div>
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-badge">Reserva tu experiencia</div>
+                <h2 class="cta-title">¿Listo para vivir<br>la <em>hermandad</em>?</h2>
+                <p class="cta-text">Primera visita con descuento especial. Descubre por qué somos la barbería mejor calificada de la ciudad.</p>
+                <div class="cta-actions">
+                    <a href="#" class="btn-gold btn-lg">Reservar Ahora <i class="fas fa-calendar-check"></i></a>
+                    <a href="#" class="btn-ghost btn-lg">Llámanos <i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact snap-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-tag"><span class="tag-line"></span><span>Contacto</span></div>
+                    <h2 class="section-title">Estamos aquí<br>para <em>ti</em></h2>
+                    <div class="contact-details">
+                        <div class="contact-item"><i class="fas fa-map-marker-alt"></i><div><strong>Dirección</strong><p>Cra. 45 #53-165, Nte. Centro Historico<br>Barranquilla, Atlántico</p></div></div>
+                        <div class="contact-item"><i class="fas fa-phone"></i><div><strong>Teléfono</strong><p>316 9444364</p></div></div>
+                        <div class="contact-item"><i class="fas fa-clock"></i><div><strong>Horarios</strong><p>Abre a las 9:00 a. m.</p></div></div>
+                        <div class="contact-item"><i class="fab fa-instagram"></i><div><strong>Instagram</strong><p><a href="https://www.instagram.com/brotherhooddeluxe/" target="_blank" style="color:#D4AF37">@brotherhooddeluxe</a></p></div></div>
+                        <div class="contact-item"><i class="fas fa-star"></i><div><strong>Calificación</strong><p>5.0 <span style="color:#D4AF37">★★★★★</span> (9 reseñas)</p></div></div>
+                        <div class="contact-item"><i class="fas fa-rainbow"></i><div><strong>LGBTQ+</strong><p>Amigable</p></div></div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/573169444364" target="_blank" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.google.com/maps?q=10.987,−74.793" target="_blank" class="social-link" aria-label="Google Maps"><i class="fas fa-map-marked-alt"></i></a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.418399869236!2d-74.793!3d10.987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTDCsDU5JzEzLjIiTiA3NMKwNDcnMzQuOCJX!5e0!3m2!1ses!2sco!4v1" width="100%" height="100%" style="border:0;border-radius:16px" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de Brotherhood Deluxe"></iframe>
+                    </div>
+                    <div class="map-info">
+                        <i class="fas fa-check-circle" style="color:#D4AF37"></i>
+                        <span><strong>Cra. 45 #53-165</strong> — Nte. Centro Historico, Barranquilla</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">B</div>
+                    <p class="footer-desc">Barber Shop premium en Barranquilla. Donde tu imagen se convierte en experiencia. Calidad, estilo y buena vibra. 💈</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links"><h4>Explorar</h4><a href="#hero">Inicio</a><a href="#about">Nosotros</a><a href="#services">Servicios</a><a href="#barbers">Barberos</a><a href="#gallery">Galería</a></div>
+                <div class="footer-links"><h4>Servicios</h4><a href="#">Corte Clásico</a><a href="#">Fade Premium</a><a href="#">Barba de Maestro</a><a href="#">Corte + Barba</a><a href="#">Tratamientos</a></div>
+                <div class="footer-links"><h4>Horarios</h4><p>Lun - Vie<br>8:00 AM - 8:00 PM</p><p>Sábados<br>8:00 AM - 8:00 PM</p><p>Domingos<br>10:00 AM - 5:00 PM</p></div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Brotherhood Deluxe. Todos los derechos reservados.</p>
+                <p>Hecho con <i class="fas fa-heart" style="color:#D4AF37"></i> para caballeros</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
